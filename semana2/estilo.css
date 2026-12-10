@@ -1,0 +1,65 @@
+
+body{
+    box-sizing: border-box;
+    background-color: lightgrey;
+    color: black;
+    line-height: 1.6;
+
+}
+
+
+header{
+    background-color: brown;
+    color: beige;
+}
+h1{
+    border: 2px solid black ;
+    border-radius: 10px;
+    text-align: center ;
+}
+
+.bonito{
+  
+    background-color: brown;
+    font-weight: bold;
+    color: black;
+    text-align: center;
+    
+}
+
+ .fonte {
+  font-family: "Libertinus Math", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+    
+
+
+
+.titulo{
+    border: 2px solid black;
+    
+    font-size: 40px;
+    letter-spacing: 1px;
+    font-family: verdana,arial,sans-serif;
+    
+}
+
+.subtitulo{
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+
+
+a:hover{
+    color: red;
+}
+
+
+footer{
+    background-color: brown;
+    color: beige;
+}

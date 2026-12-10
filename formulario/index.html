@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz para programadores</title>
+    <link rel="stylesheet"  href="stile.css"
+</head>
+<body>
+    <header>
+        <h1>Quiz interativo para programadores</h1>
+        <p>Teste seus conhecimentos em programação</p>
+    </header>
+    <main> 
+        <!--Introdução-->
+        <section>
+
+            <h2>Sobre o quiz</h2>
+
+            <p><strong>Este quiz</strong> foi desenvolvido para testar seus conhecimentos em programação, como <em>Linguagens de programação</em>, conceitos básicos e mais.</p>
+            <p>Você encontrará diferentes tipos de perguntas, incluindo múltipla escolha, texto e perguntas de data. Desafie-se com este quiz.</p>
+            <p>Você poderá encontrar alguns acrônimos como  <abbr title="Hypertext Markup Language">HTML</abbr>e <abbr title="Cascading Style Sheets">CSS</abbr>, que são comumente usados em questões relacionadas ao desenvolvimento web</p>
+        
+        </section>
+
+<!--Pergunta 1: Múltipla-->
+
+        <section>
+
+            <h2> Qual linguagem é utilizada para estruturar as páginas web?</h2>
+
+            <form>
+
+                <input type="radio" value="Python" id="p1a" name="pergunta1">
+                <label for="p1a">Python</label>
+            <br>
+                <input type="radio" value="HTML" id="p1b" name="pergunta1">
+                <label for="p1b">HTML</label>
+            <br>
+                <input type="radio" value="JavaScript" id="p1c" name="pergunta1">
+                <label for="p1c">JavaScript</label>
+            <br>
+                <input type="radio" value="Ruby" id="p1d" name="pergunta1">
+                <label for="p1d">Ruby</label>
+           
+             </form>
+
+        </section>
+
+        <!--Pergunta 2 : Texto-->
+
+        <section>
+            <h2>Pergunta 2: Na URL https://www.google.com com o trecho "google.com" é o ___________</h2>
+            <form>
+                <input Type="text" id="p2" name="pergunta2" placeholder="Digite aqui sua resposta...">
+            
+            </form>
+        </section>
+        <!--Pergunta3: Data-->
+        <section>
+            <h2>Pergunta 3 : Em que ano o HTML lançou sua primeira versão?</h2>
+            <form>
+                <input type="date" id="p3" name="pergunta3">
+            </form>
+        </section>
+
+        <!--Pergunta 4: Upload-->
+        <section>
+            <h2>Pergunta 4: Faça o Upload de um arquivo </h2>
+            <form>
+                <input type="file" id="p4" name="pergunta4">
+            </form>
+        </section>
+
+        <!--Pergunta 5: Menu suspenso-->
+        <section>
+            <h2>Pergunta 5: Selecione o atributo do input que define o seu tipo</h2>
+            <form>
+                <select id="p5" name="pergunta5">
+                    <option value="type">Type</option>
+                    <option value="name">Name</option>
+                    <option value="id">Id</option>
+                    <option value="value">Value</option>
+                    
+                </select>
+            </form>
+        </section>
+        <br>
+        <!--Nos dê o seu feedback-->
+        <section>
+            <form>
+                <fieldset>
+                    <legend>Nos dê o seu feedback</legend>
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome...">
+                   <br>
+                   <label for="email" >Email:</label>
+                   <input type="email" id="email" placeholder="Digite seu email...">
+                   <br>
+                   <label for="feedback">Feedback:</label> <br>
+                   <textarea id="feedback" name="feedback" rows="4" cols="50" placeholder="Digite o seu feedback..."></textarea>
+                  <br>
+                  
+                   <button onclick="alert('Feedback enviado!')">Envie o feedback</button>
+                </fieldset>
+            </form>
+
+        </section>
+    </main>
+    <footer></footer>
+
+    
+</body>
+</html>

@@ -1,0 +1,53 @@
+body{
+    background-color: lightgray;
+    
+}
+
+
+
+header{
+
+    background-color: brown;
+        color: beige;
+
+}
+
+.centro{
+    text-align: center;
+}
+.centro1{
+    text-align: center;
+    background-color: lightgray;
+    color: black;
+}
+.centro2{
+text-align: center;
+background-color: black;
+color: white;
+}
+.centro3{
+    text-align: center;
+    background-color: brown;
+    color: white;
+}
+.centro4{
+    text-align: center;
+    background-color: red;
+    color: white;
+}
+h1{
+    color: beige;
+}
+h3{
+    color: beige;
+}
+footer{
+    background-color: brown;
+    color: white;
+    text-align: center;
+    
+    
+}
+a:hover{
+    color: red;
+}

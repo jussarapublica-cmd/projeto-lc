@@ -1,0 +1,91 @@
+/*Está inserido no index*/
+body {
+    background-color: #fdfaf5;
+    color: #3d3d3d;
+    font-family: Verdana, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Cabeçalho */
+header {
+    border-bottom: 4px solid #970503;
+    padding: 25px;
+    background: linear-gradient(135deg, #5d1010, #a52a2a);
+    color: white;
+    text-align: center;
+}
+
+
+h1{
+    font-size: 30px;
+    letter-spacing: 1px;
+    color: rgb(151, 5, 3);
+     background-color: darkgrey;
+}
+h2{
+    margin: 16px;
+    color: #1a5632;
+    font-size: 22px;
+    color: rgb(151, 5, 3); background-color: darkgrey;
+}
+strong{
+    color: #b5179e;
+}
+.destaque{
+    background-color: #fff4d6;
+    font-weight: bold;
+    text-align: center;
+}
+
+footer{
+    padding: 16px;
+    background-color: #3d3d3d;
+    color: #fdfaf5;
+    text-align: center;
+}
+
+a {
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #970503;
+}
+.minha-foto{
+    border-radius: 50%;
+    border: 2px dotted red;
+}
+
+.botao {
+    background-color: rgb(122, 4, 4);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.botao:hover {
+    background-color: #5d5f62;
+}
+
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 23px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    .botao {
+        padding: 10px 15px;
+    }
+
+    .minha-foto {
+        width: 160px;
+        height: 160px;
+    }
+}

@@ -1,0 +1,41 @@
+header{
+    background-color: brown;
+        color: beige;
+
+}
+
+h3{
+    font-family: 'Courier New', Courier, monospace;
+    color: brown;
+}
+
+.centro{
+    text-align: center;
+}
+.centro1{
+    text-align: center;
+    background-color: lightgray;
+    color: black;
+}
+.centro2{
+text-align: center;
+background-color: black;
+color: white;
+}
+.centro3{
+    text-align: center;
+    background-color: brown;
+    color: white;
+}
+.centro4{
+    text-align: center;
+    background-color: red;
+    color: white;
+}
+p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+a:hover{
+    color: red;
+    text-decoration: underline;
+}
